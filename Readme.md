@@ -87,7 +87,8 @@ Follow these steps to run the project locally.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/MuhammadAfaq1/Zombie-Survival-Game.git
+git clone https://github.com/MuhammadAfaq1/3D-Zombie-Survival-Game
+
 ```
 
 **2. Open Unity Hub**
